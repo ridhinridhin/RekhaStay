@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>The Rekha’s – Luxury Stay</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- Cookie Banner -->
+<div class="cookie-banner" id="cookieBanner">
+    <p>We use cookies to improve your experience.</p>
+    <button onclick="acceptCookies()">Accept</button>
+</div>
+
+<!-- Header -->
+<header id="header">
+    <div class="logo">The Rekha's Stay</div>
+    <div class="menu-toggle" id="menuToggle" onclick="toggleMenu()">☰</div>
+    <nav id="navMenu">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#amenities">Amenities</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#dining">Dining</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- Hero -->
+<section class="hero" id="home">
+    <div class="hero-slider">
+        <div class="hero-slide active" style="background-image: url('images/unsplash1.jpg');"></div>
+        <div class="hero-slide" style="background-image: url('images/unsplash2.jpg');"></div>
+        <div class="hero-slide" style="background-image: url('images/unsplash3.jpg');"></div>
+    </div>
+
+    <div class="hero-content">
+        <h1>EXPERIENCE LUXURY IN THE HEART OF COORG!</h1>
+        <a href="https://www.booking.com" target="_blank" class="hero-btn book-btn">
+    Book your stay
+</a>
+       <a href="https://wa.me/917760334576" target="_blank" class="hero-btn message-btn">
+    Message us!
+</a>
+    </div>
+</section>
+
+
+<!-- About -->
+<section class="about" id="about">
+    <h2>About Us</h2>
+    <h3>Rekha’s Stay – An Elegant Escape in the Heart of Coorg</h3>
+    <p>
+        Set amidst the pristine landscapes of Coorg, Rekha’s Stay is a refined homestay designed for guests who seek tranquility, comfort, and understated luxury. 
+        Surrounded by lush greenery and serene natural beauty, our retreat offers an intimate and peaceful experience away from the noise of everyday life.</p>
+
+    <p>
+        Each room at Rekha’s Stay is tastefully curated with a focus on elegance and privacy. Featuring private entrances and sound-insulated interiors, our accommodations ensure a calm and uninterrupted stay. Guests can enjoy premium amenities including high-speed complimentary Wi-Fi, a flat-screen TV with streaming services, and an in-room electric kettle. Plush bedding, thoughtfully designed interiors, and modern, immaculate bathrooms elevate your comfort. 
+        Select rooms also feature a private balcony or sit-out area overlooking manicured gardens, offering a perfect setting for quiet moments and scenic views.</p>
+
+    <p>
+        Mornings begin with a freshly prepared gourmet vegetarian breakfast, crafted with care and served in a serene, nature-filled ambiance to start your day on a refreshing note.</p>
+
+    <p>
+        As the day winds down, indulge in exclusive BBQ evenings paired with a cozy bonfire, soft ambient music, and the gentle charm of Coorg’s evenings. 
+        It’s an experience designed for relaxation, connection, and indulgence.</p>
+        
+    <p>
+        Whether you are visiting for a luxurious weekend getaway or an extended retreat, Rekha’s Stay invites you to experience warm hospitality, refined comfort, and the timeless beauty of Coorg.
+    </p>
+</section>
+
+<!-- Amenities -->
+<section id="amenities" class="dark">
+    <h2>Amenities</h2>
+    <div class="grid">
+        <div>✔ Free Wi-Fi</div>
+        <div>✔ Parking</div>
+        <div>✔ Campfire</div>
+        <div>✔ Garden View</div>
+        <div>✔ Room Service</div>
+        <div>✔ Power Backup</div>
+    </div>
+</section>
+
+<!-- Gallery Slider -->
+<section id="gallery">
+    <h2>Gallery</h2>
+
+    <div class="gallery-grid">
+    <div class="gallery-item small">
+        <img src="images/unsplash4.jpg">
+    </div>
+
+    <div class="gallery-item large">
+        <img src="images/unsplash5.jpg">
+    </div>
+
+    <div class="gallery-item wide">
+        <img src="images/unsplash6.jpg">
+    </div>
+</div>
+
+
+</section>
+
+<!-- Dining -->
+<section id="dining" class="dark">
+    <h2>Dining at Rekha’s Stay – A Culinary Experience Amidst Nature</h2>
+    <p>
+        At Rekha’s Stay, dining is not just a meal—it’s an experience. Start your day with a freshly prepared gourmet vegetarian breakfast, featuring locally sourced ingredients and traditional flavors presented with a modern twist. 
+    Enjoy your morning tea or coffee as you take in the serene garden views and the crisp mountain air.</p>
+
+    <p>    
+        Evenings are perfect for al fresco dining by the bonfire, where guests can savor BBQ delicacies, artisanal snacks, and local wines while surrounded by the soothing sounds of nature. 
+    Our dining experience combines comfort, elegance, and the warm hospitality of Coorg, making every meal a moment to savor and remember.</p>
+
+    <p>
+        For those seeking a more private or intimate experience, meals can also be enjoyed in the cozy ambiance of your room or private terrace, ensuring complete relaxation and personalized service.
+    </p>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+    <h2>Contact</h2>
+    <p>📍 Ammathi, Coorg, Karnataka</p>
+    <p>📞 +91 9xxxx xxxxx</p>
+    <p>✉️ theRekhastay@example.com</p>
+</section>
+
+<!-- Footer -->
+<footer>
+    <h4>The Rekha's Stay</h4>
+    <p>© 2025 The Rekha’s Stay | All Rights Reserved</p>
+</footer>
+
+<!-- Booking Popup -->
+<div class="booking-popup" id="bookingPopup">
+    <div class="popup-content">
+        <span onclick="closeBooking()">✖</span>
+        <h3>Book Your Stay</h3>
+        <a href="https://wa.me/917760334576" target="_blank">WhatsApp Booking</a>
+        <a href="https://www.makemytrip.com" target="_blank">MakeMyTrip</a>
+    </div>
+</div>
+
+<div class="whatsapp-container">
+    <a href="https://wa.me/917760334576" 
+       class="whatsapp-popup" 
+       target="_blank">
+        <img src="Images/WHATSAPP_ICON.gif" alt="WhatsApp">
+    </a>
+</div>
+
+
+
+<script src="script.js"></script>
+</body>
+</html>
